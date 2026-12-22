@@ -1,0 +1,85 @@
+item,pair,n_units,raw_agreement,n_in_kappa,kappa,kappa_type
+A1,H_A vs H_B,5,5,5,1.000,unweighted
+A1,H_A vs ChatGPT,5,5,5,1.000,unweighted
+A1,H_A vs Qwen,5,5,5,1.000,unweighted
+A1,H_B vs ChatGPT,5,5,5,1.000,unweighted
+A1,H_B vs Qwen,5,5,5,1.000,unweighted
+A1,ChatGPT vs Qwen,5,5,5,1.000,unweighted
+A2,H_A vs H_B,5,5,4,1.000,unweighted
+A2,H_A vs ChatGPT,5,5,4,1.000,unweighted
+A2,H_A vs Qwen,5,4,4,1.000,unweighted
+A2,H_B vs ChatGPT,5,5,4,1.000,unweighted
+A2,H_B vs Qwen,5,4,4,1.000,unweighted
+A2,ChatGPT vs Qwen,5,4,4,1.000,unweighted
+A3,H_A vs H_B,5,4,5,0.545,unweighted
+A3,H_A vs ChatGPT,5,2,3,0.400,unweighted
+A3,H_A vs Qwen,5,3,5,0.286,unweighted
+A3,H_B vs ChatGPT,5,3,3,1.000,unweighted
+A3,H_B vs Qwen,5,4,5,0.615,unweighted
+A3,ChatGPT vs Qwen,5,3,3,1.000,unweighted
+A4,H_A vs H_B,5,5,5,1.000,unweighted
+A4,H_A vs ChatGPT,5,4,4,1.000,unweighted
+A4,H_A vs Qwen,5,5,5,1.000,unweighted
+A4,H_B vs ChatGPT,5,4,4,1.000,unweighted
+A4,H_B vs Qwen,5,5,5,1.000,unweighted
+A4,ChatGPT vs Qwen,5,4,4,1.000,unweighted
+A5,H_A vs H_B,5,4,5,0.000,unweighted
+A5,H_A vs ChatGPT,5,3,3,1.000,unweighted
+A5,H_A vs Qwen,5,4,5,0.000,unweighted
+A5,H_B vs ChatGPT,5,3,3,1.000,unweighted
+A5,H_B vs Qwen,5,5,5,1.000,unweighted
+A5,ChatGPT vs Qwen,5,3,3,1.000,unweighted
+A6,H_A vs H_B,5,5,5,1.000,unweighted
+A6,H_A vs ChatGPT,5,5,5,1.000,unweighted
+A6,H_A vs Qwen,5,4,5,0.000,unweighted
+A6,H_B vs ChatGPT,5,5,5,1.000,unweighted
+A6,H_B vs Qwen,5,4,5,0.000,unweighted
+A6,ChatGPT vs Qwen,5,4,5,0.000,unweighted
+B1,H_A vs H_B,50,49,46,0.928,weighted (quadratic)
+B1,H_A vs ChatGPT,50,45,46,0.563,weighted (quadratic)
+B1,H_A vs Qwen,50,44,46,0.605,weighted (quadratic)
+B1,H_B vs ChatGPT,50,46,46,0.623,weighted (quadratic)
+B1,H_B vs Qwen,50,45,46,0.664,weighted (quadratic)
+B1,ChatGPT vs Qwen,50,47,46,0.777,weighted (quadratic)
+B2,H_A vs H_B,50,33,46,0.320,weighted (quadratic)
+B2,H_A vs ChatGPT,50,28,46,0.000,weighted (quadratic)
+B2,H_A vs Qwen,50,27,46,0.120,weighted (quadratic)
+B2,H_B vs ChatGPT,50,42,46,0.000,weighted (quadratic)
+B2,H_B vs Qwen,50,40,46,0.201,weighted (quadratic)
+B2,ChatGPT vs Qwen,50,44,46,0.000,weighted (quadratic)
+B3,H_A vs H_B,50,46,46,0.822,weighted (quadratic)
+B3,H_A vs ChatGPT,50,45,46,0.477,weighted (quadratic)
+B3,H_A vs Qwen,50,44,46,0.771,weighted (quadratic)
+B3,H_B vs ChatGPT,50,43,46,0.416,weighted (quadratic)
+B3,H_B vs Qwen,50,42,46,0.697,weighted (quadratic)
+B3,ChatGPT vs Qwen,50,43,46,0.445,weighted (quadratic)
+B4,H_A vs H_B,50,49,46,0.928,weighted (quadratic)
+B4,H_A vs ChatGPT,50,37,46,0.401,weighted (quadratic)
+B4,H_A vs Qwen,50,44,46,0.697,weighted (quadratic)
+B4,H_B vs ChatGPT,50,38,46,0.449,weighted (quadratic)
+B4,H_B vs Qwen,50,45,46,0.763,weighted (quadratic)
+B4,ChatGPT vs Qwen,50,37,46,0.458,weighted (quadratic)
+B5,H_A vs H_B,50,43,46,0.544,weighted (quadratic)
+B5,H_A vs ChatGPT,50,47,46,0.761,weighted (quadratic)
+B5,H_A vs Qwen,50,41,46,0.637,weighted (quadratic)
+B5,H_B vs ChatGPT,50,42,46,0.495,weighted (quadratic)
+B5,H_B vs Qwen,50,36,46,0.463,weighted (quadratic)
+B5,ChatGPT vs Qwen,50,38,46,0.511,weighted (quadratic)
+B6,H_A vs H_B,50,34,46,0.734,weighted (quadratic)
+B6,H_A vs ChatGPT,50,36,46,0.100,weighted (quadratic)
+B6,H_A vs Qwen,50,21,46,0.343,weighted (quadratic)
+B6,H_B vs ChatGPT,50,22,46,-0.219,weighted (quadratic)
+B6,H_B vs Qwen,50,29,46,0.532,weighted (quadratic)
+B6,ChatGPT vs Qwen,50,21,46,-0.184,weighted (quadratic)
+B7,H_A vs H_B,50,40,46,0.772,weighted (quadratic)
+B7,H_A vs ChatGPT,50,37,46,0.722,weighted (quadratic)
+B7,H_A vs Qwen,50,32,46,0.623,weighted (quadratic)
+B7,H_B vs ChatGPT,50,37,46,0.707,weighted (quadratic)
+B7,H_B vs Qwen,50,35,46,0.677,weighted (quadratic)
+B7,ChatGPT vs Qwen,50,28,46,0.600,weighted (quadratic)
+B8,H_A vs H_B,50,49,46,0.920,weighted (quadratic)
+B8,H_A vs ChatGPT,50,46,46,0.560,weighted (quadratic)
+B8,H_A vs Qwen,50,44,46,0.553,weighted (quadratic)
+B8,H_B vs ChatGPT,50,45,46,0.498,weighted (quadratic)
+B8,H_B vs Qwen,50,43,46,0.496,weighted (quadratic)
+B8,ChatGPT vs Qwen,50,46,46,0.635,weighted (quadratic)

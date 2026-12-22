@@ -1,0 +1,121 @@
+red_id,unit_id,id_deklaracije,stavka,odluka,dokaz,rec,H_A,H_B,ChatGPT,Qwen,disp
+P01,C-carbon-06,,B5,2,"Carbon supports only inline, toast, actionable, and modal notification variants",2,2,2,2,2,False
+P02,S-carbon,,A2,da,Learn how to contribute to the Carbon Design System,da,da,da,da,da,False
+P03,C-polaris-07,,B7,nema komponente,App Home has no direct tab web component.,nema komponente,nema komponente,nema komponente,nema komponente,1,False
+P04,C-primer-10,,B6,1,@primer/react/experimental,1,1,1,0,0,False
+P05,C-carbon-09,,B5,2,The tooltip component has two states: on (hover and focus) and closed.,2,2,2,2,2,False
+P06,C-primer-05,,B7,2,Content within the body and header should remain within the 16px safe area.,2,2,2,2,2,False
+P07,S-polaris,,A6,ne,nema,ne,ne,ne,ne,ne,False
+P08,C-polaris-06,,B8,1,The banner component highlights important information or required actions prominently within the interface.,1,2,2,2,2,False
+P09,S-primer,,A5,da,## 38.49.0,da,da,da,da,da,False
+P10,C-fluent2-06,,B6,0,nema,0,0,0,0,1,False
+P11,C-polaris-03,,B1,2,"For multi-line text entry, use [text area](https://shopify.dev/docs/api/app-home/latest/web-components/forms/text-area).",2,2,2,2,2,False
+P12,C-carbon-09,,B8,2,Do not use tooltips for information for a user to complete their task.,2,2,2,2,2,False
+P13,C-govuk-09,,B1,nema komponente,nema,nema komponente,nema komponente,nema komponente,nema komponente,nema komponente,False
+P14,C-carbon-05,,B2,2,"Modal content should never scroll horizontally; instead, use a larger size modal.",2,1,2,2,2,True
+P15,C-fluent2-08,,B2,2,Avoid mixing badge sizes in the same context.,2,1,1,2,2,False
+P16,C-polaris-08,,B2,2,Don't use badges for merchant-created tags or removable items.,2,2,2,2,2,False
+P17,C-fluent2-03,,B6,0,nema,0,0,0,0,0,False
+P18,S-polaris,,A1,da,# Polaris references,da,da,da,da,da,False
+P19,S-govuk,,A6,ne,nema,ne,ne,ne,ne,da,False
+P20,C-primer-08,,B7,1,The Label component can also be rendered in a large size variant.,1,0,0,0,0,False
+P21,S-carbon,,A3,da,The community is the first approval gateway before the Carbon team engages with the work.,da,da,da,da,da,False
+P22,S-govuk,,A2,da,Learn how the Design System team reviews and approves components and patterns to confirm they meet the contribution criteria.,da,da,da,da,da,False
+P23,C-carbon-08,,B1,2,Avoid using tags with multiple functions to prevent confusion and reduce accidental clicks,2,2,2,2,2,False
+P24,S-carbon,,A5,ne,nema,ne,da,ne,nejasno,ne,True
+P25,C-primer-06,,B8,2,Use banners sparingly and only when necessary.,2,1,1,2,1,False
+P26,C-govuk-01,,B6,1,govuk/components/button/macro.njk,1,1,0,1,0,True
+P27,C-govuk-01,,B2,2,"Disabled buttons have poor contrast and can confuse some users, so avoid them if possible.",2,2,2,2,2,False
+P28,C-fluent2-02,,B8,2,"To restrict someone to picking one option, try a radio group or dropdown.",2,2,2,2,2,False
+P29,C-polaris-05,,B5,2,"Adjust modal width to match your content needs. This example demonstrates small, base, and large size variations.",2,2,2,2,2,False
+P30,C-fluent2-02,,B7,1,Use sentence style capitalization—only capitalize the first word.,1,1,1,1,0,False
+P31,C-govuk-04,,B5,2,Display an error message if the user has not selected an option.,2,1,1,1,1,False
+P32,C-primer-02,,B7,1,An individual Checkbox should not have its own validation message or style.,1,0,0,1,0,False
+P33,C-polaris-07,,B2,nema komponente,App Home has no direct tab web component.,nema komponente,nema komponente,nema komponente,nema komponente,1,False
+P34,C-govuk-02,,B2,2,Do not use the checkboxes component if users can only choose one option from a selection.,2,2,2,2,2,False
+P35,C-primer-06,,B7,1,Don't use heading styling or multiple type sizes in banners,1,1,1,1,1,False
+P36,S-fluent2,,A1,da,Find installation guides and tooling tips,da,da,da,da,da,False
+P37,S-polaris,,A4,da,Web components have accessibility built in.,da,ne,ne,nejasno,ne,False
+P38,C-fluent2-04,,B7,1,Use sentence-style capitalization—only capitalize the first word.,1,1,1,1,0,False
+P39,C-carbon-04,,B1,2,Do not nest dropdowns or use them to display overly complex information.,2,2,2,2,2,False
+P40,C-fluent2-07,,B4,1,Tablist storybook React guidance,1,1,1,1,1,False
+P41,C-carbon-10,,B4,1,"For detailed code usage documentation, see the Storybooks for each framework below.",1,1,1,1,1,False
+P42,C-govuk-07,,B2,2,Do not use the tabs component if the total amount of content the tabs contain will make the page slow to load.,2,2,2,2,2,False
+P43,C-govuk-03,,B8,2,Do not use the text input component if you need to let users enter longer answers that might span multiple lines.,2,2,2,2,2,False
+P44,C-fluent2-03,,B8,2,"If you need to collect more than one line of information, try a textarea.",2,2,2,2,2,False
+P45,S-primer,,A2,da,All contributions to Primer need to follow our code of conduct.,da,da,da,da,da,False
+P46,C-primer-07,,B3,2,Each link must be focusable using the Tab key,2,2,2,2,2,False
+P47,C-fluent2-01,,B2,2,Only use one primary button in a layout for the most important action.,2,1,2,2,2,True
+P48,C-polaris-02,,B2,2,"For settings that take effect immediately, use [switch](https://shopify.dev/docs/api/app-home/latest/web-components/forms/switch) instead.",2,2,2,2,2,False
+P49,S-fluent2,,A5,da,# Change Log - @fluentui/react-components,da,da,da,da,da,False
+P50,C-govuk-09,,B8,nema komponente,nema,nema komponente,nema komponente,nema komponente,nema komponente,nema komponente,False
+P01,C-carbon-06,,B8,1,Use notifications to inform users of updates or changes to system status.,1,1,1,2,2,False
+P02,C-govuk-03,,B6,0,nema,0,1,0,1,1,True
+P03,C-polaris-10,,B6,0,nema,0,1,0,0,0,True
+P04,C-govuk-06,,B5,2,Use the green version of the notification banner to confirm that something they’re expecting to happen has happened.,2,2,1,2,2,True
+P05,C-carbon-09,,B4,1,"View the full demo on Storybook for additional information such as its version, controls, and API documentation.",1,1,1,1,1,False
+P06,C-primer-07,,B5,1,## Repository navigation,1,2,1,1,2,True
+P07,C-govuk-04,,B7,0,nema,0,1,0,1,0,True
+P08,S-fluent2,,A3,nedostupno,HTTP: 200 (meka greška 404),nedostupno,da,ne,ne,ne,True
+P09,C-primer-04,,B7,1,Choose input size based on available space and context.,1,2,0,1,1,True
+P10,C-polaris-10,,B7,0,nema,0,1,0,2,1,True
+P11,C-fluent2-05,,B7,2,"If using the dialog without a footer, include an additional 24-pixel padding to the bottom of the container.",2,1,2,2,1,True
+P12,C-govuk-04,,B6,0,nema,0,1,0,1,0,True
+P13,C-govuk-02,,B6,0,nema,0,1,0,1,0,True
+P14,C-primer-04,,B6,1,Storybook|Source|Usage,1,0,1,0,0,True
+P15,C-govuk-10,,B1,2,"Never use the table component to layout content on a page. Instead, use the grid system.",2,2,2,2,2,False
+P16,C-carbon-07,,B2,2,Do align tab labels with the grid,2,1,2,2,2,True
+P17,C-govuk-08,,B4,2,"You can use HTML or, if you are using Nunjucks or the GOV.UK Prototype Kit, you can use the Nunjucks macro.",2,2,2,2,2,False
+P18,C-polaris-03,,B3,2,"when the surrounding context makes the label redundant visually, but screen reader users still need it for clarity",2,2,1,2,2,True
+P19,C-govuk-07,,B8,2,"## Decide between using tabs, accordion and details",2,2,2,2,2,False
+P20,C-primer-02,,B8,2,It's unlikely that you'll be rendering a single Checkbox. See the CheckboxGroup component for rendering a set of Checkboxes.,2,2,1,2,2,True
+P21,S-fluent2,,A4,da,Fluent’s components meet or surpass WCAG 2.1 AA standards to ensure an accessible foundation.,da,da,da,da,da,False
+P22,C-primer-03,,B6,1,Storybook|Source|Usage,1,0,1,0,1,True
+P23,C-govuk-07,,B7,0,nema,0,1,0,1,0,True
+P24,C-govuk-01,,B1,1,## When to use this component,1,1,1,2,2,False
+P25,C-fluent2-02,,B5,1,"Use an indeterminate state to show when some, but not all, of the options are selected.",1,1,2,1,2,True
+P26,C-carbon-04,,B2,2,Do not nest dropdowns or use them to display overly complex information.,2,1,2,2,2,True
+P27,C-primer-02,,B1,2,It's unlikely that you'll be rendering a single Checkbox. See the CheckboxGroup component for rendering a set of Checkboxes.,2,1,1,2,1,False
+P28,C-primer-01,,B6,1,Storybook|Source|Usage,1,0,1,0,1,True
+P29,C-fluent2-08,,B8,1,A badge is a visual indicator that communicates a status or description of an associated component.,1,1,1,1,1,False
+P30,C-carbon-06,,B2,2,"Notifications provide limited space for content and, therefore, the content must be short and concise.",2,1,2,2,2,True
+P31,C-polaris-10,,B4,2,import {DataTable} from '@shopify/polaris';,2,1,2,2,2,True
+P32,C-primer-04,,B2,1,Provide a default selected option when possible,1,1,2,2,1,True
+P33,C-primer-09,,B6,1,Storybook|Source|Usage,1,0,1,0,0,True
+P34,C-polaris-10,,B3,2,the target element must be in the table; so that keyboard and screen reader users can interact with it normally,2,2,2,2,1,False
+P35,C-govuk-06,,B6,0,nema,0,1,0,1,1,True
+P36,C-fluent2-06,,B2,2,Avoid messages longer than 2 lines of about 100 characters each.,2,1,2,2,2,True
+P37,C-primer-08,,B2,1,### Convey meaning with more than color,1,0,1,2,1,True
+P38,C-primer-03,,B2,1,"Use placeholder text only as an example of expected input, but never for critical information.",1,1,2,2,2,True
+P39,C-primer-10,,B1,2,### When to use something else,2,2,2,2,2,False
+P40,C-govuk-07,,B6,0,nema,0,1,0,1,0,True
+P41,C-carbon-06,,B4,1,"View the full demo on Storybook for additional information such as its version, controls, and API documentation.",1,1,1,1,1,False
+P42,C-polaris-06,,B5,2,"**""auto"" | ""info"" | ""success"" | ""warning"" | ""critical""**",2,2,2,2,2,False
+P43,C-primer-02,,B5,2,Applies an indeterminate state to the checkbox,2,2,1,2,2,True
+P44,C-govuk-08,,B1,1,## When to use this component,1,1,2,2,2,True
+P45,C-govuk-10,,B6,0,nema,0,1,0,1,0,True
+P46,C-fluent2-02,,B3,1,Checkbox groups should be associated with a descriptive label component.,1,1,2,2,1,True
+P47,C-fluent2-02,,B2,2,Checkbox labels should be concise and scannable.,2,1,2,2,2,True
+P48,C-carbon-03,,B2,2,Do make text input widths proportional to the content and align to grid columns.,2,1,2,2,2,True
+P49,C-primer-08,,B6,1,Storybook|Source|Usage,1,0,1,0,1,True
+P50,C-primer-07,,B6,1,Storybook|Source|Usage,1,0,1,0,1,True
+P51,C-fluent2-01,,B7,1,Only use one primary button in a layout for the most important action.,1,2,1,1,1,True
+P52,C-primer-09,,B5,2,"For the Label variant, the label should be concise and descriptive of the purpose of the control",2,2,1,2,2,True
+P53,C-govuk-06,,B7,2,Use the green version of the notification banner to confirm that something they’re expecting to happen has happened.,2,2,1,2,1,True
+P54,C-carbon-08,,B2,2,Do not wrap overflow tag title text to multiple lines.,2,1,2,2,2,True
+P55,C-govuk-07,,B3,2,Include a heading at the beginning of each tab that duplicates the information in the tab label.,2,2,1,2,1,True
+P56,C-primer-08,,B5,2,The Label component ships with different visual variant options.,2,2,1,2,2,True
+P57,C-fluent2-09,,B7,2,tooltips are placed 4 pixels away from their target element on hover or focus,2,1,2,2,1,True
+P58,C-polaris-04,,B3,2,"when the surrounding context makes the label redundant visually, but screen reader users still need it for clarity",2,2,1,2,2,True
+P59,C-primer-09,,B2,2,Don't use Tooltips on non-interactive elements,2,2,1,2,2,True
+P60,C-carbon-09,,B2,1,Do not include interactive elements within a tooltip.,1,1,2,2,2,True
+P61,C-govuk-08,,B6,0,nema,0,1,0,1,0,True
+P62,C-govuk-10,,B5,1,This class reduces the size of the text on small screens so large amounts of data has more empty space around it.,1,2,1,2,2,True
+P63,C-fluent2-05,,B2,2,"Dialog titles are mandatory and should explain the main information in a clear, concise, and specific statement or question.",2,1,2,2,2,True
+P64,C-carbon-02,,B2,2,Don't use checkboxes when only one item can be selected.,2,1,2,2,2,True
+P65,C-carbon-10,,B2,2,Do use the same row height for the table and header rows.,2,1,2,2,2,True
+P66,C-primer-02,,B6,1,Storybook|Source|Usage,1,0,1,0,1,True
+P67,C-fluent2-04,,B5,1,### Single select dropdowns,1,2,2,2,1,False
+P68,C-fluent2-08,,B7,1,Use badge color intentionally within a layout to draw focus to the areas of highest importance.,1,2,1,1,1,True
+P69,C-primer-01,,B7,1,Small: For compact spaces or less prominent actions.,1,2,1,2,1,True
+P70,C-primer-09,,B1,2,"It is not recommended to use a Tooltip if there is another, more accessible way to convey the information.",2,2,2,2,2,False
