@@ -1,0 +1,120 @@
+# Codebook: dokumentacija dizajn sistema (nacrt v1.7)
+
+Status: nacrt, verzija 1.7 (12.12.2026.). Lista sistema i funkcija je zamrznuta ovom verzijom. Prvi pilot sa dva AI kodera (33 jedinice) obavljen je 11.12.2026. i na osnovu njega su doterane stavke B4, B7 i B8 (v1.6). Provera izmena na GOV.UK i Polaris (22 jedinice) obavljena je 12.12.2026. i na osnovu nje su doterane stavke B3, B4 i B6 (v1.7). Pilot i provera zajedno obuhvataju svih 55 jedinica, pa ponovna provera verzije 1.7 ponavlja iste jedinice i navodi se kao ponovno testiranje, a ne kao nezavisna provera. Posle toga se protokol zaključava pre glavnog kodiranja sa četiri kodera.
+
+## 1. Cilj i jedinica analize
+
+- **Cilj:** opisati koliko i kakva pravila (pristupačnost, upotreba, doprinosi, verzionisanje, odlučivanje) dokumentacija javnih dizajn sistema sadrži, po komponenti i na nivou sistema, i objasniti šta to znači za tvrdnju da sistem nije samo skup komponenti nego i skup pravila.
+- **Jedinica analize:** komponenta (komponentni nivo) i dizajn sistem (nivo sistema).
+- **Uzorak (prva iteracija):** IBM Carbon i GOV.UK Design System kao studije slučaja, plus tri javna sistema za poređenje: Primer, Shopify Polaris i Microsoft Fluent 2. Ukupno pet sistema. PDS 2.0 nije uključen u kodiranje, jer nema potvrde da se njegova dokumentacija sme javno koristiti. Lista sistema je potvrđena 25.11.2026. i zamrznuta 11.12.2026. (v1.5).
+- **Komponente:** 10 po sistemu, po funkciji, potvrđene 25.11.2026. Lista je zamrznuta 11.12.2026. i ne menja se posle početka kodiranja. Nazivi na sajtovima se proveravaju pri snimanju.
+- **Jedinice kodiranja:** 55 (5 sistema za stavke A1 do A6 i 50 komponenti za stavke B1 do B8).
+
+**Početne adrese (izbor 11.12.2026.):**
+
+- **IBM Carbon:** carbondesignsystem.com.
+- **GOV.UK:** design-system.service.gov.uk.
+- **Primer:** primer.style/product/components/ (katalog: ID 60, "GitHub Primer"; ID 296, "Primer CSS", ne kodira se).
+- **Shopify Polaris:** shopify.dev/docs/api/polaris (aktuelna dokumentacija; stara adresa polaris-react.shopify.com preusmerava na nju; arhivirana verzija se ne koristi). Nazivi komponenti na novoj dokumentaciji proveravaju se pri snimanju.
+- **Microsoft Fluent 2:** fluent2.microsoft.design/components/web/react/core/ (stranica komponente, odeljak "usage").
+
+Tabela preslikavanja komponenti:
+
+| Funkcija | Carbon | GOV.UK | Primer | Polaris | Fluent 2 |
+|---|---|---|---|---|---|
+| Dugme | Button | Button | Button | Button | Button |
+| Potvrdni okvir | Checkbox | Checkboxes | Checkbox | Checkbox | Checkbox |
+| Polje za unos | Text input | Text input | TextInput | Text field | Input |
+| Padajuća lista | Dropdown | Select | Select | Select | Dropdown |
+| Dijalog | Modal | nema | Dialog | Modal | Dialog |
+| Obaveštenje | Notification | Notification banner | Banner | Banner | MessageBar |
+| Tabovi | Tabs | Tabs | UnderlineNav | Tabs | TabList |
+| Oznaka | Tag | Tag | Label | Badge | Badge |
+| Tooltip | Tooltip | nema | Tooltip | Tooltip | Tooltip |
+| Tabela podataka | Data table | Table | Table | Data table | DataGrid |
+
+Izmena u v1.5: za funkciju "Tabovi" Primer na stranici komponenti nema komponentu "Tabs", pa se kodira UnderlineNav.
+
+## 2. Nivoi kodiranja
+
+**Nivo A: sistem (jedan red po sistemu)**
+- A1. Postoji li javna dokumentacija? (da / ne)
+- A2. Postoji li javna stranica sa pravilima doprinosa? (da / ne)
+- A3. Postoji li javni governance dokument (ko odobrava izmene, ko odlučuje o izdanjima)? (da / ne)
+- A4. Postoji li javna izjava o pristupačnosti sistema? (da / ne)
+- A5. Postoji li javni changelog ili istorija izdanja? (da / ne)
+- A6. Da li je dokumentacija dostupna na jeziku koji nije engleski? (da / ne, uz naziv jezika)
+
+**Nivo B: komponenta (jedan red po komponenti)**
+- B1. Stranica o upotrebi (kada koristiti, kada ne): 0 = nema, 1 = postoji, bez pravila „kada ne“, 2 = postoji sa oba pravila
+- B2. Smernice „do/don't“ ili jednakovredna pravila: 0 = nema, 1 = postoje, ali nepotpune, 2 = potpune
+- B3. Pristupačnost po komponenti (tastatura, ARIA, kontrast, čitač ekrana): 0 = nema, 1 = samo opšta napomena ili opis svojstva bez pravila (na primer oznaka za pomoćne tehnologije), 2 = konkretno pravilo za bar jedno stanje ili ulaz komponente (na primer ponašanje tastature, ARIA atribut ili šta čitač ekrana saopštava)
+- B4. Primer koda ili uputstvo za implementaciju (računa se samo ono što je u tekstu jedinice): 0 = nema, 1 = kod ili uputstvo za jedan način implementacije, ili samo veza ka spoljnom kodu ili Storybook-u, 2 = kod ili uputstvo u tekstu za najmanje dva načina implementacije (na primer HTML i makro, ili dva okvira), ili samostalan primer
+- B5. Stanja i varijante dokumentovani: 0 = nema, 1 = delimično, 2 = potpuno
+- B6. Veza ka izvornom kodu ili biblioteci (računa se samo veza, to jest adresa ili putanja koja vodi do repozitorijuma, paketa ili izvornog fajla komponente; broj verzije bez veze, metapodaci na vrhu fajla i veze za predlaganje izmena dokumentacije ne računaju se): 0 = nema veze, 1 = veza postoji, bez verzije, 2 = veza postoji sa verzijom ili izdanjem
+- B7. Pravila o upotrebi tokena ili stilova (boja, razmak ili veličina, tipografija; zahtevi o kontrastu i ciljnoj veličini pripadaju stavci B3 i ovde se ne računaju): 0 = nema, 1 = opšta pravila (na primer pisanje velikih slova ili efekat kompaktnog rasporeda), 2 = vrednosti ili tokeni po stanju ili kontekstu
+- B8. Opis namene i odnosa prema drugim komponentama: 0 = nema, 1 = opisana je namena, 2 = opisana je namena i navedeno je kada se komponenta ne koristi ili koja se druga komponenta koristi umesto nje
+
+**Dozvoljene vrednosti (v1.7):** za stavke A: "da", "ne", "nedostupno", "nejasno" (A6 uz naziv jezika). Za stavke B: "0", "1", "2", "nema komponente", "nedostupno", "nejasno". Vrednost "nejasno" se rešava posle prve runde (pravilo 6). Vrednosti "nedostupno" i "nema komponente" ne ulaze u računanje kape; njihov broj se navodi posebno.
+
+**Ukupan skor po komponenti:** zbir B1 do B8, raspon 0 do 16. Komponente kodirane kao „nema komponente“ (vidi pravilo 8) ne ulaze u skor. Skor se koristi kao glavni pokazatelj u tekstu rada, uz prikaz po svakoj stavci, jer se ukupan skor ne može tumačiti bez nje.
+
+**Pisanje rezultata u radu:** rezultati idu po stavkama (tabela sa brojem komponenti po vrednosti za svaki sistem), zatim ukupan skor (srednja vrednost i raspon), pa primeri za svaki nivo i tekstualni opis razlika. Ograničenja (jezik, nedostupne stranice, promene tokom kodiranja, komponente bez ekvivalenta) pišu se u posebnom odeljku.
+
+## 3. Pravila kodiranja
+
+1. Kodira se stanje stranice u trenutku snimanja, ne ono što je obećano u najavi.
+2. Ako stranica nije dostupna bez prijave, beleži se kao „nedostupno“, a ne kao „nema“.
+3. Ako je informacija u drugom jeziku, kodira se kao prisutna, uz napomenu o jeziku.
+4. Ako je pravilo na zasebnoj stranici koju sistem jasno povezuje, računa se kao prisutno.
+5. Ako je pravilo samo u kodu (komentar, storybook opis), a ne u javnoj dokumentaciji, kodira se kao „nema“ i beleži se posebno.
+6. Sumnjivi slučajevi se kodiraju kao „nejasno“ i rešavaju zajedno posle prve runde. Rešenje se beleži u zapisniku sa obrazloženjem.
+7. Svaka promena pravila kodiranja posle početka glavnog kodiranja beleži se sa datumom i razlogom.
+8. Ako sistem nema komponentu iz tabele preslikavanja (na primer GOV.UK nema dijalog i tooltip), odnosno ako je nema u spisku komponenti sistema u priloženom tekstu, kodira se kao „nema komponente“ za svih osam stavki i ne ulazi u prosek skora. Vrednost 0 se daje samo kada komponenta postoji, a dokumentacija stavku ne sadrži. Beleži se u zapisniku i u odeljku o ograničenjima.
+
+## 4. Uloge i proces kodiranja
+
+- **Koder 1 (čovek):** Koder A.
+- **Koder 2 (čovek):** Koder B.
+- **Koder 3 (AI):** Qwen 3.6 (35b), lokalno, preko Ollame. Temperatura, seed i veličina konteksta se zadaju i beleže.
+- **Koder 4 (AI):** ChatGPT (OpenAI), preko Codex CLI uz ChatGPT Plus prijavu. Tačan identifikator modela se potvrđuje pre pilota i upisuje u dnevnik ponovljivosti. Temperatura i seed nisu dostupni za podešavanje, što se navodi u radu.
+- **Recenzent:** Recenzent (nezavisna osoba; recenzent skupa o dizajn sistemima je druga osoba).
+- **Autor** ne kodira, da bi kodiranje ostalo nezavisno od tumačenja rada. Autor vodi README, šemu i zapisnik.
+- AI koderi koriste isti kodbuk, ista pravila i iste arhivske snimke kao ljudski koderi. Svaka jedinica se kodira u novoj, odvojenoj sesiji, bez uvida u tuđe izlaze. Beleže se naziv modela, verzija alata, datum i kontrolne vrednosti (SHA-256) uputstva, kodbuka, šeme i ulaza.
+- Svi koderi kodiraju iste unose bez uvida u tuđe ocene.
+- **Pilot:** 3 sistema, 10 komponenti po sistemu. Kodiranje se ponavlja za stavke ispod praga dok slaganje ne bude prihvatljivo.
+- **Mera:** Cohenova kapa po stavci (A1 do A6, B1 do B8) za svaki od šest parova kodera; za stavke B ponderisana (kvadratna težina). Za sva četiri kodera dodatno Fleissova kapa, kao pregled, a ne kao zamena za parove. Prag: kapa ≥ 0,70 po stavci pre glavnog kodiranja (predlog, ne standard).
+- Nesaglasnosti se rešavaju u razgovoru kodera, ne prepisivanjem jedne ocene drugom. Svaka razlika i njeno rešenje beleži se u zapisniku. Recenzent proverava.
+- Neuspelo izvršavanje AI kodera (tehnička greška, nevalidan format odgovora, nedostajuće stavke) ponavlja se najviše jednom. Neslaganje sa ljudskim koderom nikad nije razlog za ponovno generisanje.
+- Recenzent dobija šemu, sirove ocene, zapisnik i README.
+
+## 5. Zapis izvora (obavezno za svaku stavku)
+
+- URL stranice
+- datum pristupa (dd.mm.gggg)
+- verzija ili naziv izdanja sistema, ako je dostupna
+- arhivski snimak (PDF ili web arhiva), jer se dokumentacija menja
+- ime kodera i datum kodiranja
+- za AI kodere: naziv modela, verzija alata, datum sesije, kontrolne vrednosti ulaza i, gde je moguće, parametri (temperatura, seed, veličina konteksta)
+- napomena, ako je stranica delimično nedostupna ili je pravilo nađeno u drugom izvoru
+
+## 6. Otvorena pitanja pre prve iteracije
+
+- Potvrditi saglasnost kodera A, kodera B i recenzenta, i da li se navode u radu (potvrđeno od autora 11.12.2026.).
+- Potvrditi tačan identifikator modela za Kodera 4 i tačan naziv Qwen modela (`ollama list`).
+- Pilot nije urađen.
+
+## 7. Veza sa radom
+
+- Kategorija 3 (dokumentacija i pristupačnost) iz okvira rada.
+- Kategorija 5 (organizacija rada, doprinosi i odlučivanje), kroz A2 i A3.
+- Ulaz za evaluaciju tvrdnje da sistem ima pravila, a ne samo komponente.
+- PDS 2.0 se u ovom datasetu ne kodira, niti se pojavljuje u kodiranim podacima. Njegova dokumentacija se u radu može opisivati samo onim što je već objavljeno i dozvoljeno za javno navođenje.
+
+## 8. Zapis izmena
+
+- **v1.5, 11.12.2026.:** zamrznuta lista pet sistema i deset funkcija; upisane početne adrese; za funkciju Tabovi kod Primera kodira se UnderlineNav; Koder 4 zamenjen: ChatGPT preko Codex CLI umesto DeepSeek V4.1 Flash Free (razlog: nije bilo moguće podesiti i dokumentovati parametre, a besplatna varijanta nije stabilan izbor za ponovljivost); Koder 3 opisan kao Qwen 3.6 (35b) lokalno preko Ollame; određen način računanja slaganja za četiri kodera (Cohenova kapa za šest parova plus Fleissova kapa); dodate dozvoljene vrednosti stavki i pravilo ponavljanja neuspelih izvršavanja; ispravljena slovna greška u zapisu v1.4.
+- **v1.4, 25.11.2026.:** potvrđen izbor AI kodera (Koder 3 i Koder 4) kao dodatnih nezavisnih kodera, po odluci autora. Verzije modela su: qwen 3.6:35b (opencode / ollama) i DeepSeek V4.1 Flash Free (u v1.3 je pogrešno upisano „DeepSeek V4 Flash“). Potvrđena lista pet sistema i deset komponenti po funkciji, uz tabelu preslikavanja (odeljak 1). Dodato pravilo 8 za komponente bez ekvivalenta. Ispravljena oznaka recenzenta u odeljku 4.
+- **v1.3, 25.11.2026.:** dodati AI koderi (Koder 3 i Koder 4) u odeljak 4, dopunjen zapis izvora (model, verzija, sesija, prompt) u odeljku 5 i otvorena pitanja u odeljku 6. Razlog: planirano je da AI alati budu dodatni nezavisni koderi, kao što prikazuje prezentacija (dva AI kodera po skupu podataka). Kodbuk pre ove izmene nije to pominjao.
+- **v1.6, 11.12.2026.:** posle prvog pilota (dva AI kodera, 33 jedinice) doterane definicije stavki B4 (računa se samo tekst jedinice; spoljne veze daju najviše 1), B7 (kontrast i ciljna veličina pripadaju B3) i B8 (nivo 2 traži granicu upotrebe ili upućivanje na drugu komponentu); pravilo 8 prošireno na komponente kojih nema u spisku komponenti sistema. Razlog: nisko slaganje na B4, B7 i B8 zbog dvosmislenih definicija.
+- **v1.7, 12.12.2026.:** posle provere na GOV.UK i Polaris (dva AI kodera, 22 jedinice) doterane stavke B3 (granica između opšte napomene i konkretnog pravila), B4 (HTML i makro računaju se kao dva načina implementacije) i B6 (računa se samo veza do koda ili paketa; broj verzije, metapodaci na vrhu fajla i veze za predlaganje izmena dokumentacije ne računaju se). Razlog: nisko slaganje na B3 i B6 na novim sistemima, jer definicije nisu razdvajale pomenutu verziju od veze do koda i opštu napomenu od konkretnog pravila.

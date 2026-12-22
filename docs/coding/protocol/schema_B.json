@@ -1,0 +1,216 @@
+{
+ "type": "object",
+ "properties": {
+  "unit_id": {
+   "type": "string"
+  },
+  "B1": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "0",
+      "1",
+      "2",
+      "nema komponente",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "B2": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "0",
+      "1",
+      "2",
+      "nema komponente",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "B3": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "0",
+      "1",
+      "2",
+      "nema komponente",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "B4": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "0",
+      "1",
+      "2",
+      "nema komponente",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "B5": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "0",
+      "1",
+      "2",
+      "nema komponente",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "B6": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "0",
+      "1",
+      "2",
+      "nema komponente",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "B7": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "0",
+      "1",
+      "2",
+      "nema komponente",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "B8": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "0",
+      "1",
+      "2",
+      "nema komponente",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "napomena": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "unit_id",
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "B7",
+  "B8",
+  "napomena"
+ ],
+ "additionalProperties": false
+}

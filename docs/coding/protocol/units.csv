@@ -1,0 +1,56 @@
+unit_id,tip,sistem,funkcija,komponenta
+S-carbon,A,carbon,sistem,IBM Carbon
+S-govuk,A,govuk,sistem,GOV.UK Design System
+S-primer,A,primer,sistem,Primer
+S-polaris,A,polaris,sistem,Shopify Polaris
+S-fluent2,A,fluent2,sistem,Microsoft Fluent 2
+C-carbon-01,B,carbon,dugme,Button
+C-carbon-02,B,carbon,potvrdni_okvir,Checkbox
+C-carbon-03,B,carbon,polje_za_unos,Text input
+C-carbon-04,B,carbon,padajuca_lista,Dropdown
+C-carbon-05,B,carbon,dijalog,Modal
+C-carbon-06,B,carbon,obavestenje,Notification
+C-carbon-07,B,carbon,tabovi,Tabs
+C-carbon-08,B,carbon,oznaka,Tag
+C-carbon-09,B,carbon,tooltip,Tooltip
+C-carbon-10,B,carbon,tabela_podataka,Data table
+C-govuk-01,B,govuk,dugme,Button
+C-govuk-02,B,govuk,potvrdni_okvir,Checkboxes
+C-govuk-03,B,govuk,polje_za_unos,Text input
+C-govuk-04,B,govuk,padajuca_lista,Select
+C-govuk-05,B,govuk,dijalog,nema
+C-govuk-06,B,govuk,obavestenje,Notification banner
+C-govuk-07,B,govuk,tabovi,Tabs
+C-govuk-08,B,govuk,oznaka,Tag
+C-govuk-09,B,govuk,tooltip,nema
+C-govuk-10,B,govuk,tabela_podataka,Table
+C-primer-01,B,primer,dugme,Button
+C-primer-02,B,primer,potvrdni_okvir,Checkbox
+C-primer-03,B,primer,polje_za_unos,TextInput
+C-primer-04,B,primer,padajuca_lista,Select
+C-primer-05,B,primer,dijalog,Dialog
+C-primer-06,B,primer,obavestenje,Banner
+C-primer-07,B,primer,tabovi,UnderlineNav
+C-primer-08,B,primer,oznaka,Label
+C-primer-09,B,primer,tooltip,Tooltip
+C-primer-10,B,primer,tabela_podataka,Table
+C-polaris-01,B,polaris,dugme,Button
+C-polaris-02,B,polaris,potvrdni_okvir,Checkbox
+C-polaris-03,B,polaris,polje_za_unos,Text field
+C-polaris-04,B,polaris,padajuca_lista,Select
+C-polaris-05,B,polaris,dijalog,Modal
+C-polaris-06,B,polaris,obavestenje,Banner
+C-polaris-07,B,polaris,tabovi,Tabs
+C-polaris-08,B,polaris,oznaka,Badge
+C-polaris-09,B,polaris,tooltip,Tooltip
+C-polaris-10,B,polaris,tabela_podataka,Data table
+C-fluent2-01,B,fluent2,dugme,Button
+C-fluent2-02,B,fluent2,potvrdni_okvir,Checkbox
+C-fluent2-03,B,fluent2,polje_za_unos,Input
+C-fluent2-04,B,fluent2,padajuca_lista,Dropdown
+C-fluent2-05,B,fluent2,dijalog,Dialog
+C-fluent2-06,B,fluent2,obavestenje,MessageBar
+C-fluent2-07,B,fluent2,tabovi,TabList
+C-fluent2-08,B,fluent2,oznaka,Badge
+C-fluent2-09,B,fluent2,tooltip,Tooltip
+C-fluent2-10,B,fluent2,tabela_podataka,DataGrid

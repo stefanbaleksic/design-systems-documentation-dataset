@@ -1,0 +1,158 @@
+{
+ "type": "object",
+ "properties": {
+  "unit_id": {
+   "type": "string"
+  },
+  "A1": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "A2": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "A3": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "A4": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "A5": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz"
+   ],
+   "additionalProperties": false
+  },
+  "A6": {
+   "type": "object",
+   "properties": {
+    "vrednost": {
+     "type": "string",
+     "enum": [
+      "da",
+      "ne",
+      "nedostupno",
+      "nejasno"
+     ]
+    },
+    "dokaz": {
+     "type": "string"
+    },
+    "jezik": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "vrednost",
+    "dokaz",
+    "jezik"
+   ],
+   "additionalProperties": false
+  },
+  "napomena": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "unit_id",
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5",
+  "A6",
+  "napomena"
+ ],
+ "additionalProperties": false
+}
