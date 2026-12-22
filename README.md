@@ -13,6 +13,7 @@ A dataset of publicly documented design systems, UI libraries and style guidelin
 
 | Path | What it is |
 |---|---|
+| `docs/coding/` | Coding documentation: codebook, instructions for human and AI coders, empty forms, disagreement record and agreement tables (see `docs/coding/README.md`). |
 | `source/index.html` | The published page. Its `DATA` array is the single source of the records. |
 | `source/SOURCE.json`, `source/SHA256SUMS` | Which page version was used (artifact version `1794905101-55af`) and its checksum. |
 | `data/design_systems.csv` | The cleaned dataset (297 rows). Use this file for analysis. |
